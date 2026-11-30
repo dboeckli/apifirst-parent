@@ -1,5 +1,13 @@
 # API First Development with OpenAPI and Spring Boot
 
+[![Maven Build](https://github.com/dboeckli/apifirst-parent/actions/workflows/maven-build.yml/badge.svg)](https://github.com/dboeckli/apifirst-parent/actions/workflows/maven-build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_apifirst-parent&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dboeckli_apifirst-parent)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_apifirst-parent&metric=coverage)](https://sonarcloud.io/summary/new_code?id=dboeckli_apifirst-parent)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_apifirst-parent&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_apifirst-parent)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_apifirst-parent&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_apifirst-parent)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_apifirst-parent&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_apifirst-parent)
+
 ## Überblick
 
 Dieses Projekt demonstriert die API-First-Entwicklung unter Verwendung von OpenAPI und Spring Boot. Es basiert auf dem Udemy-Kurs [API First Engineering with Spring Boot](https://www.udemy.com/course/api-first-engineering-with-spring-boot).
@@ -185,15 +193,13 @@ repo, starts opencode, and connects the IntelliJ MCP server.
 Allow the kit source (GitHub without cloning):
 
 ```powershell
-sbx settings set kit.allowedSources --% "[\"docker.io/\",\"codeberg.org/dboeckli/\"]"
+sbx settings set kit.allowedSources --% "[\"docker.io/\",\"github.com/dboeckli/\",\"codeberg.org/dboeckli/\"]"
 ```
 
 Start a new sandbox:
 
 ```powershell
-sbx run opencode `
-    --kit "git+https://codeberg.org/dboeckli/opencode-sandbox-kit.git#dir=opencode-agent" `
-    --template docker.io/domboeckli/sbx-opencode-tooling:latest `
+sbx run docker.io/domboeckli/sbx-opencode:latest `
     --skills=off `
     --static-mcp idea,k8s,docker `
     . `
@@ -212,3 +218,8 @@ Start one of the servers via the IntelliJ run configurations (`ApifirstServerApp
 `apifirst-client` optionally uses `apifirst-client/compose.yaml` (busybox) when the
 `spring-boot-docker-compose` starter is active; the servers need no external services (in-memory /
 H2).
+
+## Credits
+
+Many thanks to **John Thompson** ([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+for his excellent Spring Framework / Spring Boot courses on Udemy.
