@@ -9,7 +9,7 @@ maven-enforcer plugin). Multi-module Maven build:
   `apifirst-server`, NodePort `30081`.
 - `apifirst-server-jpa` — API implementation with JPA (H2). Namespace `apifirst-server-jpa`,
   NodePort `30082`.
-- `apifirst-client` — generated RestTemplate client and API tests.
+- `apifirst-client` — generated RestClient client and API tests.
 
 Both servers implement the same API (`ch.guru.springframework.apifirst.*`) with different storage
 backends. Main classes are `ch.guru.springframework.apifirst.apifirstserver.server.ApifirstServerApplication`

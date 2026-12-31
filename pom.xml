@@ -70,7 +70,7 @@
     <openapi.apiPackage>ch.guru.springframework.apifirst.client</openapi.apiPackage>
     <openapi.modelPackage>ch.guru.springframework.apifirst.model</openapi.modelPackage>
     <openapi.modelNameSuffix>Dto</openapi.modelNameSuffix>
-    <openapi.library>resttemplate</openapi.library>
+    <openapi.library>restclient</openapi.library>
 
     <frontend-maven-plugin.version>2.0.2</frontend-maven-plugin.version>
 

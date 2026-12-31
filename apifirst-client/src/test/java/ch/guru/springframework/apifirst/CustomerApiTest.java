@@ -5,7 +5,6 @@ import ch.guru.springframework.apifirst.model.CustomerDto;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.web.client.RestTemplate;
 
 import java.util.List;
 
@@ -20,7 +19,7 @@ class CustomerApiTest {
 
     @BeforeEach
     void setup() {
-        ApiClient apiClientJpa = new ApiClient(new RestTemplate());
+        ApiClient apiClientJpa = new ApiClient(ApiClient.buildRestClient());
 
         apiClientJpa.setBasePath("http://localhost:" + 8081);
         customerApiJpa = new CustomerApi(apiClientJpa);
